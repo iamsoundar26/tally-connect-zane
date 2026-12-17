@@ -106,3 +106,4 @@ body{font-size:14px;-webkit-font-smoothing:antialiased}
 .vh2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(max-width:1600px){#bar .note{display:none}}
 @media(prefers-reduced-motion:reduce){.ck.work{animation:none}}
+#bar[hidden]{display:none}
